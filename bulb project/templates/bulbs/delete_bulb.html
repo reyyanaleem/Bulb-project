@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Delete {{ bulb.model }} | Energy Saver Bulb Company{% endblock %}
+{% block page_title %}Delete Bulb{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-6">
+        <div class="card bg-white border-danger">
+            <div class="card-header bg-danger text-white py-3">
+                <h5 class="mb-0 fw-semibold">
+                    <i class="bi bi-exclamation-triangle me-2"></i>Confirm Deletion
+                </h5>
+            </div>
+            <div class="card-body p-4">
+                <p class="mb-3">
+                    Are you sure you want to permanently delete the following bulb from inventory?
+                </p>
+                <div class="p-3 bg-light rounded border mb-4">
+                    <div class="fw-bold">{{ bulb.model }}</div>
+                    <div class="text-muted small">
+                        {{ bulb.watt }} W &bull; {{ bulb.shape }} &bull; {{ bulb.color }} &bull; ${{ bulb.price }}
+                    </div>
+                </div>
+                <form method="post" class="d-flex justify-content-end gap-2">
+                    {% csrf_token %}
+                    <a href="{% url 'bulbs:all_bulbs' %}" class="btn btn-light">Cancel</a>
+                    <button type="submit" class="btn btn-danger">
+                        <i class="bi bi-trash me-1"></i>Confirm Delete
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

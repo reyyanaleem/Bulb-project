@@ -1,0 +1,58 @@
+:root {
+    --primary-dark-green: #14532d;
+    --secondary-green: #16a34a;
+    --bg-light-gray: #f8fafc;
+    --text-dark-gray: #1f2937;
+}
+
+body {
+    background-color: var(--bg-light-gray);
+    color: var(--text-dark-gray);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.sidebar {
+    background-color: var(--primary-dark-green);
+    min-height: 100vh;
+    width: 250px;
+}
+
+.sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    border-radius: 0.5rem;
+    padding: 0.65rem 1rem;
+    margin-bottom: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: var(--secondary-green);
+    color: #ffffff;
+}
+
+.stat-card {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 0.5rem;
+    background-color: rgba(22, 163, 74, 0.12);
+    color: var(--secondary-green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.card {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
